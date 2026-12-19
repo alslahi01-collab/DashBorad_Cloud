@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --drc-primary: #7D1828;
+    --drc-secondary: #9C3346;
+    --drc-tint-1: #C77B89;
+    --drc-tint-2: #A14C5C;
+    --drc-dark: #5D5A60;
+    --drc-neutral: #B9BBC1;
+    --drc-light-1: #D7B2B9;
+    --drc-light-2: #E5D8DC;
+    --drc-accent-blue: #3599B8;
+    --drc-accent-teal: #4AC5BB;
+    --drc-accent-gold: #F4D25A;
+    --drc-accent-coral: #FB8281;
+    --drc-bg: #F3F4F6;
+    --drc-ink: #25252A;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    background-color: #F3F4F6;
+    color: #25252A;
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] {
+    font-family: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.tabular-nums-western {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+.kpi-glass {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.78));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(215, 178, 185, 0.55);
+  box-shadow: 0 8px 24px -8px rgba(125, 24, 40, 0.09);
+}
+
+.chart-surface {
+  background: #FFFFFF;
+  border: 1px solid rgba(229, 216, 220, 0.85);
+  box-shadow: 0 6px 20px -8px rgba(37, 37, 42, 0.07);
+}
+
+.smooth-ease {
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel-enter {
+  animation: fadeSlideDown 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "DRC | Protection & Mixed Migration Dashboard",
+  "description": "Interactive bilingual Protection & Mixed Migration analytics dashboard with KoboToolbox integration, Excel/CSV/JSON import, dynamic target tracking, and self-contained shared HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

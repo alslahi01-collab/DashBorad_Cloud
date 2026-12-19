@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "dashboardId": "dash_example01",
+  "name": "Example dashboard",
+  "updatedAt": "2026-12-19T00:00:00.000Z",
+  "source": { "type": "local-file", "fileName": "sample-beneficiaries.xlsx", "sheet": "Beneficiaries" },
+  "dateColumn": "Date",
+  "filters": { "dateFrom": "", "dateTo": "", "equals": {} },
+  "fieldLabels": {
+    "Gender": { "ar": "الجنس", "en": "Gender" },
+    "Governorate": { "ar": "المحافظة", "en": "Governorate" }
+  },
+  "layout": { "columns": 2, "showValues": true },
+  "charts": [
+    { "chartId": "chart_gender_donut", "kind": "dimension", "column": "Gender", "title": { "ar": "الجنس", "en": "Gender" }, "chartType": "donut", "visible": true, "fullWidth": false },
+    { "chartId": "chart_gender_bars", "kind": "dimension", "column": "Gender", "title": { "ar": "الجنس (أشرطة)", "en": "Gender (bars)" }, "chartType": "bar", "visible": true, "fullWidth": false },
+    { "chartId": "chart_governorate", "kind": "dimension", "column": "Governorate", "title": { "ar": "حسب المحافظة", "en": "By governorate" }, "chartType": "column", "visible": true, "fullWidth": true },
+    { "chartId": "chart_services", "kind": "group", "columns": ["Dry_Food", "First_Aid", "Awareness_Session"], "title": { "ar": "الخدمات", "en": "Services" }, "chartType": "bar", "visible": true, "fullWidth": true }
+  ],
+  "kpis": [
+    { "kpiId": "kpi_total", "column": "Beneficiaries_Count", "operation": "sum", "label": { "ar": "إجمالي المستفيدين", "en": "Total beneficiaries" }, "target": 1000 }
+  ]
+}
